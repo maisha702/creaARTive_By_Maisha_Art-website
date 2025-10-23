@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artwork Details | creARTive By Maisha</title>
+  <link rel="stylesheet" href="details-style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="header-container">
+    <h1 class="logo">creARTive By Maisha</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#details">Details</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Artwork Details Section -->
+<section id="details" class="gallery">
+  <h2>Order Details</h2>
+
+  <div class="product-details">
+    
+
+
+      <div class="extra-details">
+        
+        <p><strong>Availability:</strong> <span id="art-availability">Made to Order</span></p>
+        <p><strong>Estimated Delivery:</strong> <span id="art-delivery">5–7 Working Days</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Customize Size Section -->
+  <div class="custom-size-section">
+    <h2>Customize Size</h2>
+    <p>You can select a standard size or request a custom dimension to match your wall space 💕</p>
+
+    <form id="sizeForm">
+      <label for="size">Choose a Size:</label>
+      <select id="size" name="size">
+        <option value="small">Small (12"x12")</option>
+        <option value="medium">Medium (18"x18")</option>
+        <option value="large">Large (24"x24")</option>
+        <option value="custom">Custom Size</option>
+      </select>
+
+      <div id="custom-size-fields" style="display: none;">
+        <input type="text" id="custom-width" placeholder="Width (in inches)">
+        <input type="text" id="custom-height" placeholder="Height (in inches)">
+      </div>
+    </form>
+  </div>
+
+  <!-- Customer Info Section -->
+  <div class="form-section">
+    <h2>Customer Information</h2>
+    <form id="purchaseForm">
+      <input type="text" id="cust-name" placeholder="Full Name" required>
+      <input type="email" id="cust-email" placeholder="Email Address" required>
+      <input type="text" id="cust-phone" placeholder="Phone Number" required>
+      <input type="text" id="cust-address" placeholder="Shipping Address" required>
+      <button type="submit" class="buy-btn">Confirm Order</button>
+    </form>
+  </div>
+</section>
+
+<!-- Floating Chat Section -->
+<div id="chat-box">
+  <div id="chat-header">💬 Chat With Us</div>
+  <div id="chat-content" class="hidden">
+    <p>Hi there! 👋<br>How can we help you today?</p>
+    <textarea id="chat-input" placeholder="Type your message..."></textarea>
+    <button id="chat-send">Send</button>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-bottom">
+    &copy; 2025 creARTive By Maisha | Thank you for your purchase 💕
+  </div>
+</footer>
+
+<script>
+  // Toggle custom size input
+  const sizeSelect = document.getElementById('size');
+  const customSizeFields = document.getElementById('custom-size-fields');
+  sizeSelect.addEventListener('change', () => {
+    if (sizeSelect.value === 'custom') {
+      customSizeFields.style.display = 'block';
+    } else {
+      customSizeFields.style.display = 'none';
+    }
+  });
+
+  // Chat toggle
+  const chatHeader = document.getElementById('chat-header');
+  const chatContent = document.getElementById('chat-content');
+  chatHeader.addEventListener('click', () => {
+    chatContent.classList.toggle('hidden');
+  });z
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

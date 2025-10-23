@@ -1,0 +1,280 @@
+/* -------------------------------
+    Base Styles
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+}
+
+body {
+    background-color: #fff5f8;
+    color: #4a3a4c;
+    line-height: 1.6;
+}
+
+/* -------------------------------
+    Header
+--------------------------------*/
+header {
+    background-color: #f3d6e4;
+    padding: 20px 0;
+}
+
+header .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header .logo {
+    font-family: "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #9b6b84;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #6b4f62;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #9b6b84;
+}
+
+/* -------------------------------
+    Artwork Details Section
+--------------------------------*/
+.gallery {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #9b6b84;
+}
+
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    background-color: #fff0f6;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(155, 107, 132, 0.1);
+
+    width: 80%;          /* Decrease width to 80% of parent container */
+    max-width: 900px;    /* Optional: prevent it from being too wide on large screens */
+    margin: 0 auto;      /* Center it horizontally */
+}
+
+
+
+.product-details .info {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Heading styles */
+.product-details h3 {
+    font-size: 1.8rem;
+    color: #9b6b84;
+}
+
+.product-details h4 {
+    font-size: 1.4rem;
+    color: #6b4f62;
+}
+
+/* Center text and container for Order Details */
+.extra-details {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.extra-details p {
+    font-size: 1rem;
+    color: #4a3a4c;
+    margin: 8px 0;
+}
+
+
+
+
+/* -------------------------------
+    Customize Size Section
+--------------------------------*/
+.custom-size-section,
+.form-section {
+    margin: 50px auto;               /* centers the section and keeps top/bottom gap */
+    padding: 25px;
+    background-color: #fff0f6;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(155, 107, 132, 0.1);
+    
+    width: 90%;                      
+    max-width: 900px;            
+    text-align: center;    
+}
+
+.custom-size-section h2,
+.form-section h2 {
+    font-size: 2rem;
+    color: #9b6b84;
+    margin-bottom: 20px;             /* a bit more gap below headings */
+}
+
+.custom-size-section form,
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.custom-size-section select,
+.custom-size-section input,
+.form-section input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d8a1c3;
+    font-size: 1rem;
+}
+
+#custom-size-fields {
+    display: flex;
+    gap: 10px;
+}
+
+.buy-btn {
+    background-color: #d8a1c3;
+    color: #fff5f8;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.buy-btn:hover {
+    background-color: #9b6b84;
+    transform: translateY(-2px);
+}
+
+/* -------------------------------
+    Floating Chat Box
+--------------------------------*/
+#chat-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 260px;
+    font-size: 0.9rem;
+    z-index: 999;
+}
+
+#chat-header {
+    background-color: #9b6b84;
+    color: #fff5f8;
+    padding: 10px;
+    border-radius: 15px 15px 0 0;
+    text-align: center;
+    cursor: pointer;
+}
+
+#chat-content {
+    display: block;
+    background-color: #fff0f6;
+    border-radius: 0 0 15px 15px;
+    padding: 10px;
+    box-shadow: 0 10px 20px rgba(155, 107, 132, 0.1);
+}
+
+#chat-content.hidden {
+    display: none;
+}
+
+#chat-input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #d8a1c3;
+}
+
+#chat-send {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    background-color: #9b6b84;
+    color: #fff5f8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#chat-send:hover {
+    background-color: #7a4e67;
+}
+
+/* -------------------------------
+    Footer
+--------------------------------*/
+footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+    background-color: #9b6b84;
+    color: #fff5f8;
+    font-size: 0.95rem;
+}
+
+/* -------------------------------
+    Responsive Design
+--------------------------------*/
+@media (max-width: 768px) {
+    .product-details {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    #custom-size-fields {
+        flex-direction: column;
+    }
+
+    header .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    header nav ul {
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

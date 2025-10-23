@@ -1,0 +1,341 @@
+/* -------------------------------
+    Base Styles
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif; /* Elegant serif font */
+}
+
+body {
+    background-color: #fff5f8; /* Soft off-white with pinkish tint */
+    color: #4a3a4c; /* Softer dark purple-pink for text */
+    line-height: 1.6;
+}
+
+/* -------------------------------
+    Header
+--------------------------------*/
+header {
+    background-color: #f3d6e4; /* Morve pink pastel header */
+    padding: 20px 0;
+}
+
+header .header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header .logo {
+    font-family: "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #9b6b84; /* Muted morve pink shade */
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #6b4f62; /* Softer text color */
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #9b6b84; /* Highlight on hover */
+}
+
+/* -------------------------------
+    Hero Section
+--------------------------------*/
+.hero {
+    background: linear-gradient(135deg, #f8cde3, #ffeef4); /* Soft morve gradient */
+    text-align: center;
+    padding: 100px 20px;
+    color: #4a3a4c;
+}
+
+.hero-content h2 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #9b6b84;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-content .btn {
+    padding: 12px 30px;
+    background-color: #d8a1c3; /* Soft pink button */
+    color: #fff5f8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(155, 107, 132, 0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-content .btn:hover {
+    background-color: #9b6b84; /* Darker morve pink */
+    transform: translateY(-3px);
+}
+
+/* -------------------------------
+    Gallery Section
+--------------------------------*/
+.gallery {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fff0f6; /* Light morve pink tint */
+}
+
+.gallery h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #9b6b84;
+}
+
+/* Container for all product cards */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px 80px; /* Horizontal gap 50px, vertical gap 80px */
+}
+
+/* Individual product card styling */
+.product-card {
+    background-color: #fff5f8; /* Soft card background */
+    border-radius: 12px;
+    padding: 15px;
+    width: 220px; /* Fixed width ensures 4 cards per row */
+    box-shadow: 0 4px 15px rgba(155, 107, 132, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(155, 107, 132, 0.2);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #f3d6e4;
+}
+
+.product-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #9b6b84;
+}
+
+.product-card p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #6b4f62;
+}
+
+.product-card button {
+    background-color: #9b6b84;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.product-card button:hover {
+    background-color: #7a4e67;
+    transform: translateY(-2px);
+}
+
+/* Buy Button Specific */
+.buy-btn {
+    padding: 10px 25px;
+    background-color: #d8a1c3;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff5f8;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.buy-btn:hover {
+    background-color: #9b6b84;
+    transform: translateY(-2px);
+}
+
+/* -------------------------------
+    About Section
+--------------------------------*/
+.about {
+    padding: 80px 20px;
+    background-color: #f3d6e4;
+}
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-container img {
+    width: 300px;       
+    height: 300px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    margin-bottom: 20px; 
+}
+
+.about-text {
+    max-width: 500px;
+    color: #4a3a4c;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #9b6b84;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* -------------------------------
+    Contact Section
+--------------------------------*/
+.contact-section {
+    background: linear-gradient(135deg, #ffeef4, #f8cde3);
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-card, .social-card {
+    background-color: #fff5f8;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(155, 107, 132, 0.2);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover, .social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(155, 107, 132, 0.3);
+}
+
+.contact-card h2, .social-card h2 {
+    color: #9b6b84;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.contact-card p {
+    font-size: 1rem;
+    color: #4a3a4c;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-card img {
+    width: 22px;
+    height: 22px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icons a img {
+    width: 38px;
+    height: 38px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: invert(0.2) sepia(0.3) saturate(4) hue-rotate(300deg);
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+    filter: invert(0.5) sepia(0.8) saturate(5) hue-rotate(300deg);
+}
+
+/* -------------------------------
+    Footer
+--------------------------------*/
+.footer-bottom {
+    background-color: #9b6b84;
+    padding: 20px 0;
+    text-align: center;
+    color: #fff5f8;
+    font-size: 0.95rem;
+}
+
+/* -------------------------------
+    Responsive Design
+--------------------------------*/
+@media (max-width: 768px) {
+    header .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
